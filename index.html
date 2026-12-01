@@ -1,63 +1,140 @@
+
 <html>
+<head>
+  <meta charset="UTF-8">
+  <title>Моє портфоліо</title>
 
-  <head>
+  <style>
+    body {
+      background: #fce4ec;
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 30px 10px;
+    }
 
-    <style>
+    .portfolio {
+      background: #fff0f5;
+      width: 400px;
+      max-width: 95%;
+      box-sizing: border-box;
+      margin: 30px auto;
+      padding: 12px;
+      border: 3px solid #e8a1b5;
+      border-radius: 15px;
+      box-shadow: 0 5px 15px #d88da550;
+    }
 
-      .header {
+    .header {
+      background: #e88da8;
+      color: white;
+      text-align: center;
+      font-size: 25px;
+      font-weight: bold;
+      padding: 18px;
+      border-radius: 10px;
+      border: 2px solid #cf6f91;
+      letter-spacing: 2px;
+    }
 
-        background: purple;
+    .subtitle {
+      text-align: center;
+      color: #b34d75;
+      font-size: 14px;
+      font-style: italic;
+      margin: 18px;
+    }
 
-        height: 400px;
+    .content {
+      display: flex;
+      gap: 12px;
+      padding: 12px;
+      background: #fbd5e1;
+      border: 2px solid #e8a1b5;
+      border-radius: 12px;
+    }
 
-        width: 100%;
+    .photo {
+      width: 125px;
+      height: 160px;
+      flex-shrink: 0;
+      border-radius: 12px;
+      overflow: hidden;
+      background: #e88da8;
+    }
 
-        text-align: center;
+    .photo img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
 
-        font-family: Arial, serif;
+    .info {
+      background: #f4b6c9;
+      color: #71364d;
+      flex: 1;
+      padding: 8px;
+      border-radius: 12px;
+      font-size: 12px;
+      overflow-wrap: anywhere;
+    }
 
-        font-size: 50px;
+    .info p {
+      font-weight: bold;
+      border-bottom: 1px solid #e88da8;
+      padding-bottom: 5px;
+    }
 
-        font-weight: bold;
+    .footer {
+      background: #e88da8;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      margin-top: 12px;
+      border-radius: 10px;
+      border: 2px solid #cf6f91;
+      font-size: 12px;
+      line-height: 1.8;
+    }
 
-        color: pink;
+  </style>
+</head>
 
-      }
+<body>
 
-      .footer {
+  <div class="portfolio">
 
-        background: pink;
+    <div class="header">
+      ПОРТФОЛІО
+    </div>
 
-        height: 150px;
+    <div class="subtitle">
+      «Завжди прагну до нових можливостей та знань»
+    </div>
 
-        width: 100%;
+    <div class="content">
 
-        text-align: center;
+      <div class="photo">
+        <img src="photo.jpg" alt="Моє фото">
+      </div>
 
-        font-family: Arial, serif;
-
-        font-size: 25px;
-
-        color: purple;
-
-      }
-
-    </style>
-
-  </head>
-
-  <body>
-
-    <div class="header">Портфоліо</div>
-
-    <div class="footer">
-
-      <p>© 2026 Моє портфоліо</p>
-
-      <p>Контакти: dm367753@gmail.com</p>
+      <div class="info">
+        <p>Ім'я: Даша</p>
+        <p>Дата народження: 24 жовтня</p>
+        <p>Місце навчання: Ніжинський ліцей</p>
+        <p>Сфера інтересів: музика, танці, англійська мова</p>
+      </div>
 
     </div>
 
-  </body>
+    <div class="footer">
+      <b>МОЇ КОНТАКТИ</b>
+      <br>
+      Email: dm367753@gmail.com
+      <br>
+      © 2026 Моє портфоліо
+    </div>
 
+  </div>
+
+</body>
 </html>
